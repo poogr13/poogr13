@@ -36,9 +36,9 @@
 
 | หลักสูตร | หน่วยงานที่จัด | วันที่ / รายละเอียด |
 | :--- | :--- | :--- |
-| **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร** | มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Microsoft (ประเทศไทย) และไทรแองเกิ้ลซอฟท์ | 25 กรกฎาคม 2569 (2026)[cite: 4] |
-| **LINK® Certified Network Cabling (LCCE)** | LINK ASIA LIMITED | 13 พ.ย. 2025 – 13 พ.ย. 2028<br>*(No: `131125-LCCE 20256406-02`)*[cite: 2, 8] |
-| **Google Prompting Essentials** | Google & Coursera | 18 กันยายน 2025<br>[🔗 กดดูใบรับรอง](https://coursera.org/verify/specialization/JCEBX8XV2LML)[cite: 3] |
+| **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร** | มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Microsoft (ประเทศไทย) และไทรแองเกิ้ลซอฟท์ | 25 กรกฎาคม 2569 (2026) |
+| **LINK® Certified Network Cabling (LCCE)** | LINK ASIA LIMITED | 13 พ.ย. 2025 – 13 พ.ย. 2028<br>*(No: `131125-LCCE 20256406-02`)* |
+| **Google Prompting Essentials** | Google & Coursera | 18 กันยายน 2025<br>[🔗 กดดูใบรับรอง](https://coursera.org/verify/specialization/JCEBX8XV2LML) |
 
 <br>
 
@@ -61,10 +61,10 @@
 
 | งานที่ทำ | ระยะเวลา / ชื่องาน | รายละเอียด |
 | :--- | :--- | :--- |
-| **คนดูแลไอดีเกม**<br>*(Pilot / Game Account Manager)* | **1 ปี 6 เดือน** | รับดูแลไอดีเกมให้ลูกค้า ทำเควสต์ เคลียร์งานตามสั่ง ส่งงานครบทุกเคส ตรงต่อเวลา[cite: 1] |
-| **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(Atlan Community Championship)* | ช่วยเป็นทีมงานดูแลการแข่งเกม **3v3 PvP Tournament** วันที่ 12–14 มิ.ย. 2026 เงินรางวัลรวมกว่า **100,000 OPAL (มูลค่ากว่า 40,000 บาท)**[cite: 9] |
+| **คนดูแลไอดีเกม**<br>*(Pilot / Game Account Manager)* | **1 ปี 6 เดือน** | รับดูแลไอดีเกมให้ลูกค้า ทำเควสต์ เคลียร์งานตามสั่ง ส่งงานครบทุกเคส ตรงต่อเวลา |
+| **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(Atlan Community Championship)* | ช่วยเป็นทีมงานดูแลการแข่งเกม **3v3 PvP Tournament** วันที่ 12–14 มิ.ย. 2026 เงินรางวัลรวมกว่า **100,000 OPAL (มูลค่ากว่า 40,000 บาท)** |
 
 <p align="center">
   <img src="./1dd3135d011f1af018790dd40854f7d2.webp" alt="Atlan Community Championship 3v3 PvP Tournament" width="600" /><br>
-  <sub><b>Atlan Community Championship — 3v3 PvP Tournament (12–14 มิถุนายน 2026)</b></sub>[cite: 9]
+  <sub><b>Atlan Community Championship — 3v3 PvP Tournament (12–14 มิถุนายน 2026)</b></sub>
 </p>
