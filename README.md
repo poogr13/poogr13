@@ -17,7 +17,12 @@
 | ตำแหน่ง | ระยะเวลา / งาน | รายละเอียด |
 | :--- | :--- | :--- |
 | **Game Account Manager**<br>*(Pilot / ผู้ดูแลบัญชีเกม)* | **1 ปี 6 เดือน** | รับผิดชอบดูแล ID เกมอย่างละเอียด ตรงต่อเวลา และส่งมอบงานให้ลูกค้าครบถ้วนทุกเคส |
-| **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(คริสตัลออฟแอตแลน)* | ร่วมเป็นทีมงานดูแลความเรียบร้อยในการแข่งขันเกม |
+| **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(Atlan Community Championship)* | ร่วมเป็นทีมงานดูแลการแข่งขัน **3v3 PvP Tournament** (3v3 Carousel x Wonderland Plaza) วันที่ 12–14 มิ.ย. 2026 เงินรางวัลรวมกว่า **100,000 OPAL (มูลค่ากว่า 40,000 บาท)** |
+
+<p align="center">
+  <img src="./1dd3135d011f1af018790dd40854f7d2.webp" alt="Atlan Community Championship 3v3 PvP Tournament" width="600" /><br>
+  <sub><b>Atlan Community Championship — 3v3 PvP Tournament (12–14 มิถุนายน 2026)</b></sub>
+</p>
 
 ---
 
