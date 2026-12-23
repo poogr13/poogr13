@@ -1,39 +1,45 @@
-# ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) สวัสดีครับ ผม นายพระนายณ์ ไชยคชบาล (Pranay Chaicodchaban)
-
----
-
-### Game ID Caretaker & Event Staff
-
-- 🎂 **Age:** 17 years old
-- 🌍 **Based in:** Krabi, Thailand
-- ✉️ **Contact:** [easypoogr13@gmail.com](mailto:easypoogr13@gmail.com)
-
----
-
-### 💼 Experience (ประสบการณ์การทำงาน)
-
-* **ผู้ดูแลบัญชีเกม (Game ID Caretaker)**
-  * มีประสบการณ์ทำงาน **1 ปี 6 เดือน**
-  * รับผิดชอบดูแล ID เกมอย่างละเอียด ตรงต่อเวลา และส่งมอบงานให้ลูกค้าครบถ้วนทุกเคส
-* **สตาฟอีเวนต์ (Event Staff)**
-  * ร่วมเป็นทีมงานดูแลการแข่งขันเกม **Crystal of Atlan (คริสตัลออฟแอตแลน)**
-
----
-
-### 📜 Certificates & Training (ใบประกาศนียบัตรและการอบรม)
-
-* **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร**
-  * *จัดโดย:* มูลนิธิเพื่อการพัฒนาดิจิทัล, สมาคมอุตสาหกรรมซอฟต์แวร์ไทย (ATSI), Microsoft (ประเทศไทย) และบริษัท ไทรแองเกิ้ลซอฟท์ จำกัด
-  * *วันที่:* 25 กรกฎาคม 2569 (2026)
-* **LINK® Certified NETWORK CABLING for Engineering (LCCE)**
-  * *ออกโดย:* LINK ASIA LIMITED (No: `131125-LCCE 20256406-02`)
-  * *วันที่:* 13 พฤศจิกายน 2025 (มีผลถึง 13 พฤศจิกายน 2028)
-* **Google Prompting Essentials (4 Courses Specialization)**
-  * *ออกโดย:* Google & Coursera
-  * *วันที่:* 18 กันยายน 2025
-  * *ลิงก์ตรวจสอบ:* [Coursera Verify](https://coursera.org/verify/specialization/JCEBX8XV2LML)
-
-<p align="left">
-  <img src="./1797994831215.jpg" alt="LINK Network Cabling Certificate" width="400" />
-  <img src="./1797994850745.jpg" alt="Google Prompting Essentials Certificate" width="400" />
+<h1 align="center">
+  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="32" />
+  สวัสดีครับ ผม นายพระนายณ์ ไชยคชบาล
+</h1>
+<p align="center">
+  <b>Pranay Chaicodchaban</b> • Game ID Caretaker & Event Staff
 </p>
+
+<p align="center">
+  🎂 อายุ 17 ปี &nbsp;|&nbsp; 🌍 กระบี่, ประเทศไทย &nbsp;|&nbsp; ✉️ <a href="mailto:easypoogr13@gmail.com">easypoogr13@gmail.com</a>
+</p>
+
+---
+
+### 💼 ประสบการณ์การทำงาน (Experience)
+
+| ตำแหน่ง | ระยะเวลา / งาน | รายละเอียด |
+| :--- | :--- | :--- |
+| **ผู้ดูแลบัญชีเกม**<br>*(Game ID Caretaker)* | **1 ปี 6 เดือน** | รับผิดชอบดูแล ID เกมอย่างละเอียด ตรงต่อเวลา และส่งมอบงานให้ลูกค้าครบถ้วนทุกเคส |
+| **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(คริสตัลออฟแอตแลน)* | ร่วมเป็นทีมงานดูแลความเรียบร้อยในการแข่งขันเกม |
+
+---
+
+### 📜 ใบประกาศนียบัตรและการอบรม (Certificates)
+
+| หลักสูตร / ใบประกาศนียบัตร | หน่วยงานที่จัด | วันที่ / รายละเอียด |
+| :--- | :--- | :--- |
+| **สร้างคลิปและโปสเตอร์ด้วย AI แบบมือโปร** | มูลนิธิเพื่อการพัฒนาดิจิทัล, ATSI, Microsoft (ประเทศไทย) และไทรแองเกิ้ลซอฟท์ | 25 กรกฎาคม 2569 (2026) |
+| **LINK® Certified Network Cabling (LCCE)** | LINK ASIA LIMITED | 13 พ.ย. 2025 – 13 พ.ย. 2028<br>*(No: `131125-LCCE 20256406-02`)* |
+| **Google Prompting Essentials** | Google & Coursera | 18 กันยายน 2025<br>[🔗 ตรวจสอบใบรับรอง](https://coursera.org/verify/specialization/JCEBX8XV2LML) |
+
+<br>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <img src="./1797994831215.jpg" alt="LINK Network Cabling Certificate" height="260" /><br>
+      <sub><b>LINK® Certified Network Cabling (LCCE)</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./1797994850745.jpg" alt="Google Prompting Essentials Certificate" height="260" /><br>
+      <sub><b>Google Prompting Essentials</b></sub>
+    </td>
+  </tr>
+</table>
