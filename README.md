@@ -3,7 +3,7 @@
   สวัสดีครับ ผม นายพระนายณ์ ไชยคชบาล
 </h1>
 <p align="center">
-  <b>Pranay Chaicodchaban</b> • Game ID Caretaker & Event Staff
+  <b>Pranay Chaicodchaban</b> • Game Account Manager (Pilot / ผู้ดูแลบัญชีเกม) & Event Staff
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 | ตำแหน่ง | ระยะเวลา / งาน | รายละเอียด |
 | :--- | :--- | :--- |
-| **ผู้ดูแลบัญชีเกม**<br>*(Game ID Caretaker)* | **1 ปี 6 เดือน** | รับผิดชอบดูแล ID เกมอย่างละเอียด ตรงต่อเวลา และส่งมอบงานให้ลูกค้าครบถ้วนทุกเคส |
+| **Game Account Manager**<br>*(Pilot / ผู้ดูแลบัญชีเกม)* | **1 ปี 6 เดือน** | รับผิดชอบดูแล ID เกมอย่างละเอียด ตรงต่อเวลา และส่งมอบงานให้ลูกค้าครบถ้วนทุกเคส |
 | **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(คริสตัลออฟแอตแลน)* | ร่วมเป็นทีมงานดูแลความเรียบร้อยในการแข่งขันเกม |
 
 ---
@@ -34,11 +34,11 @@
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <img src="./1797994831215.jpg" alt="LINK Network Cabling Certificate" height="260" /><br>
+      <img src="./pot.jpg" alt="LINK Network Cabling Certificate" height="240" /><br>
       <sub><b>LINK® Certified Network Cabling (LCCE)</b></sub>
     </td>
     <td align="center" width="50%">
-      <img src="./1797994850745.jpg" alt="Google Prompting Essentials Certificate" height="260" /><br>
+      <img src="./1797994850745.jpg" alt="Google Prompting Essentials Certificate" height="240" /><br>
       <sub><b>Google Prompting Essentials</b></sub>
     </td>
   </tr>
