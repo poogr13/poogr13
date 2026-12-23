@@ -3,7 +3,7 @@
   สวัสดีครับ ผม นายพระนายณ์ ไชยคชบาล
 </h1>
 <p align="center">
-  <b>Pranay Chaicodchaban</b> • Game Account Manager (Pilot / ผู้ดูแลบัญชีเกม) & Event Staff
+  <b>Pranay Chaicodchaban</b> • IT Student | AI Prompting & Workflow | Basic Networking
 </p>
 
 <p align="center">
@@ -12,17 +12,15 @@
 
 ---
 
-### 💼 ประสบการณ์การทำงาน (Experience)
+### 🛠️ ทักษะด้าน IT & AI (Technical Skills)
 
-| ตำแหน่ง | ระยะเวลา / งาน | รายละเอียด |
-| :--- | :--- | :--- |
-| **Game Account Manager**<br>*(Pilot / ผู้ดูแลบัญชีเกม)* | **1 ปี 6 เดือน** | รับผิดชอบดูแล ID เกมอย่างละเอียด ตรงต่อเวลา และส่งมอบงานให้ลูกค้าครบถ้วนทุกเคส |
-| **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(Atlan Community Championship)* | ร่วมเป็นทีมงานดูแลการแข่งขัน **3v3 PvP Tournament** (3v3 Carousel x Wonderland Plaza) วันที่ 12–14 มิ.ย. 2026 เงินรางวัลรวมกว่า **100,000 OPAL (มูลค่ากว่า 40,000 บาท)** |
-
-<p align="center">
-  <img src="./1dd3135d011f1af018790dd40854f7d2.webp" alt="Atlan Community Championship 3v3 PvP Tournament" width="600" /><br>
-  <sub><b>Atlan Community Championship — 3v3 PvP Tournament (12–14 มิถุนายน 2026)</b></sub>
-</p>
+* **AI & Prompt Engineering**
+  * เชี่ยวชาญการออกแบบ Prompt เพื่อเพิ่มประสิทธิภาพการทำงาน วิเคราะห์ข้อมูล และสรุปข้อมูลอย่างเป็นระบบ
+  * สร้างสรรค์สื่อดิจิทัล (คลิปวิดีโอและโปสเตอร์) ด้วยเครื่องมือ AI
+* **Networking & Troubleshooting**
+  * ติดตั้งและตั้งค่าระบบเครือข่ายอินเทอร์เน็ตภายในบ้านเบื้องต้น (**Home Network Setup & Router Configuration**)
+  * จัดการตั้งค่า Wi-Fi และความปลอดภัยพื้นฐานของเครือข่ายภายในบ้าน
+  * มีความรู้พื้นฐานด้านระบบสายสัญญาณเครือข่ายมาตรฐาน (**LINK® Certified Network Cabling - LCCE**)
 
 ---
 
@@ -48,3 +46,17 @@
     </td>
   </tr>
 </table>
+
+---
+
+### 💼 ประสบการณ์การทำงาน (Experience)
+
+| ตำแหน่ง | ระยะเวลา / งาน | รายละเอียด |
+| :--- | :--- | :--- |
+| **Game Account Manager**<br>*(Pilot / ผู้ดูแลบัญชีเกม)* | **1 ปี 6 เดือน** | รับผิดชอบดูแล ID เกมอย่างละเอียด ตรงต่อเวลา และส่งมอบงานให้ลูกค้าครบถ้วนทุกเคส |
+| **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(Atlan Community Championship)* | ร่วมเป็นทีมงานดูแลการแข่งขัน **3v3 PvP Tournament** (3v3 Carousel x Wonderland Plaza) วันที่ 12–14 มิ.ย. 2026 เงินรางวัลรวมกว่า **100,000 OPAL (มูลค่ากว่า 40,000 บาท)** |
+
+<p align="center">
+  <img src="./1dd3135d011f1af018790dd40854f7d2.webp" alt="Atlan Community Championship 3v3 PvP Tournament" width="600" /><br>
+  <sub><b>Atlan Community Championship — 3v3 PvP Tournament (12–14 มิถุนายน 2026)</b></sub>
+</p>
