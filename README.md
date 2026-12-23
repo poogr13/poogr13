@@ -62,7 +62,7 @@
 | งานที่ทำ | ระยะเวลา / ชื่องาน | รายละเอียด |
 | :--- | :--- | :--- |
 | **คนดูแลไอดีเกม**<br>*(Pilot / Game Account Manager)* | **1 ปี 6 เดือน** | รับดูแลไอดีเกมให้ลูกค้า ทำเควสต์ เคลียร์งานตามสั่ง ส่งงานครบทุกเคส ตรงต่อเวลา |
-| **สตาฟอีเวนต์**<br>*(Event Staff)* | **Crystal of Atlan**<br>*(Atlan Community Championship)* | ช่วยเป็นทีมงานดูแลการแข่งเกม **3v3 PvP Tournament** วันที่ 12–14 มิ.ย. 2026 เงินรางวัลรวมกว่า **100,000 OPAL (มูลค่ากว่า 40,000 บาท)** |
+| **Support & Event Staff** | **Crystal of Atlan**<br>*(Atlan Community Championship)* | ดูแลและซัพพอร์ตผู้เข้าแข่งขันหน้างาน **3v3 PvP Tournament** คอยตอบคำถาม แก้ปัญหาเฉพาะหน้า และประสานงานรับมือกับผู้เล่นจำนวนมากในช่วงวันที่ 12–14 มิ.ย. 2026 (เงินรางวัลรวมกว่า **100,000 OPAL / มูลค่ากว่า 40,000 บาท**) |
 
 <p align="center">
   <img src="./1dd3135d011f1af018790dd40854f7d2.webp" alt="Atlan Community Championship 3v3 PvP Tournament" width="600" /><br>
